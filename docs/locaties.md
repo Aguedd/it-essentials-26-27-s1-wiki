@@ -1,17 +1,12 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+De belangrijkste locaties uit dit universum.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Zweinstein
+Het grote kasteel waar jonge heksen en tovenaars hun opleiding volgen. Het is verdeeld in vier afdelingshuizen en vol geheime gangen en bewegende trappen.
 
-## VUL AAN
+## Het Verboden Bos
+Een donker bos naast het schoolterrein waar leerlingen niet mogen komen. Er leven gevaarlijke wezens, zoals reuzenspinnen en centauren.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
-
-## VUL AAN
-
-VUL AAN
-
-## VUL AAN
-
-VUL AAN
+## Zweinsveld
+Een tovenaarsdorpje vlak bij de school. Leerlingen bezoeken het in hun vrije tijd voor snoep, grappige spullen en een drankje in een gezellige herberg.Een tovenaarsdorpje vlak bij de school. Leerlingen bezoeken het in hun vrije tijd voor snoep, grappige spullen en een drankje in een gezellige herberg.
